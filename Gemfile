@@ -19,3 +19,5 @@ group :development do
   gem 'annotate', '~> 3.0'
   gem 'listen', '~> 3.2'
 end
+
+gem "dockerfile-rails", ">= 1.7", group: :development

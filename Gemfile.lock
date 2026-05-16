@@ -76,6 +76,8 @@ GEM
     concurrent-ruby (1.2.3)
     crass (1.0.6)
     date (3.3.4)
+    dockerfile-rails (1.7.10)
+      rails (>= 3.0.0)
     enumerations (2.5.3)
       activerecord
       activesupport
@@ -226,6 +228,7 @@ PLATFORMS
 DEPENDENCIES
   active_model_serializers (~> 0.10)
   annotate (~> 3.0)
+  dockerfile-rails (>= 1.7)
   enumerations (~> 2.3)
   httparty (~> 0.21)
   listen (~> 3.2)
@@ -241,4 +244,4 @@ DEPENDENCIES
   will_paginate (~> 3.2)
 
 BUNDLED WITH
-   2.1.4
+   2.6.9
